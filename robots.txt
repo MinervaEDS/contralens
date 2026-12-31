@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://contralens.minervaeds.com/sitemap.xml
